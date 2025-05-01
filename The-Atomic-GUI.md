@@ -1,1 +1,1 @@
-The Atomic GUI has been replaced with [AtomicGen.io](https://atomicgen.io/)
+The Atomic GUI has been replaced with [AtomicGen.io](https://atomicgen.io/). Please use the website to create new atomics tests via GUI. 
